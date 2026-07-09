@@ -1,0 +1,23 @@
+# Datos crudos y de referencia (pesados / no se versionan)
+RawReads/*.fastq
+RawReads/*.fq
+RawReads/*.gz
+DNAref/*.fna
+DNAref/*.fa
+DNAref/*.gz
+# Índices de bwa
+DNAref/*.amb
+DNAref/*.ann
+DNAref/*.bwt
+DNAref/*.pac
+DNAref/*.sa
+DNAref/*.fai
+# Alineamientos pesados
+Aligned_reads/*.sam
+Aligned_reads/*.bam
+Aligned_reads/*.bai
+# BCF intermedios
+Variant_calling/*.bcf
+# Zips de FastQC (dejamos solo los HTML)
+FastQC_rawReads/*.zip
+FastQC_trimmedReads/*.zip

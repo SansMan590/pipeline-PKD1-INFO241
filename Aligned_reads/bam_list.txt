@@ -1,0 +1,2 @@
+Aligned_reads/L1.sorted.bam
+Aligned_reads/L2.sorted.bam

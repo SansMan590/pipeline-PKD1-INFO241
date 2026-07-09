@@ -1,0 +1,813 @@
+##fileformat=VCFv4.2
+##FILTER=<ID=PASS,Description="All filters passed">
+##bcftoolsVersion=1.23.1+htslib-1.23.1
+##bcftoolsCommand=mpileup -f DNAref/GCF_000001405.40_GRCh38.p14_genomic.fna.gz -b Aligned_reads/bam_list.txt -Ob -o Variant_calling/pileup.bcf
+##reference=file://DNAref/GCF_000001405.40_GRCh38.p14_genomic.fna.gz
+##contig=<ID=NC_000001.11,length=248956422>
+##contig=<ID=NT_187361.1,length=175055>
+##contig=<ID=NT_187362.1,length=32032>
+##contig=<ID=NT_187363.1,length=127682>
+##contig=<ID=NT_187364.1,length=66860>
+##contig=<ID=NT_187365.1,length=40176>
+##contig=<ID=NT_187366.1,length=42210>
+##contig=<ID=NT_187367.1,length=176043>
+##contig=<ID=NT_187368.1,length=40745>
+##contig=<ID=NT_187369.1,length=41717>
+##contig=<ID=NC_000002.12,length=242193529>
+##contig=<ID=NT_187370.1,length=161471>
+##contig=<ID=NT_187371.1,length=153799>
+##contig=<ID=NC_000003.12,length=198295559>
+##contig=<ID=NT_167215.1,length=155397>
+##contig=<ID=NC_000004.12,length=190214555>
+##contig=<ID=NT_113793.3,length=209709>
+##contig=<ID=NC_000005.10,length=181538259>
+##contig=<ID=NT_113948.1,length=92689>
+##contig=<ID=NC_000006.12,length=170805979>
+##contig=<ID=NC_000007.14,length=159345973>
+##contig=<ID=NC_000008.11,length=145138636>
+##contig=<ID=NC_000009.12,length=138394717>
+##contig=<ID=NT_187372.1,length=40062>
+##contig=<ID=NT_187373.1,length=38054>
+##contig=<ID=NT_187374.1,length=176845>
+##contig=<ID=NT_187375.1,length=39050>
+##contig=<ID=NC_000010.11,length=133797422>
+##contig=<ID=NC_000011.10,length=135086622>
+##contig=<ID=NC_000012.12,length=133275309>
+##contig=<ID=NC_000013.11,length=114364328>
+##contig=<ID=NC_000014.9,length=107043718>
+##contig=<ID=NT_113796.3,length=201709>
+##contig=<ID=NT_167219.1,length=211173>
+##contig=<ID=NT_187377.1,length=194050>
+##contig=<ID=NT_113888.1,length=191469>
+##contig=<ID=NT_187378.1,length=38115>
+##contig=<ID=NT_187379.1,length=39555>
+##contig=<ID=NT_187380.1,length=172810>
+##contig=<ID=NT_187381.1,length=43739>
+##contig=<ID=NC_000015.10,length=101991189>
+##contig=<ID=NT_187382.1,length=448248>
+##contig=<ID=NC_000016.10,length=90338345>
+##contig=<ID=NT_187383.1,length=1872759>
+##contig=<ID=NC_000017.11,length=83257441>
+##contig=<ID=NT_113930.2,length=185591>
+##contig=<ID=NT_187384.1,length=280839>
+##contig=<ID=NT_187385.1,length=112551>
+##contig=<ID=NC_000018.10,length=80373285>
+##contig=<ID=NC_000019.10,length=58617616>
+##contig=<ID=NC_000020.11,length=64444167>
+##contig=<ID=NC_000021.9,length=46709983>
+##contig=<ID=NC_000022.11,length=50818468>
+##contig=<ID=NT_187386.1,length=150754>
+##contig=<ID=NT_187387.1,length=41543>
+##contig=<ID=NT_187388.1,length=179772>
+##contig=<ID=NT_187390.1,length=42811>
+##contig=<ID=NT_187391.1,length=181920>
+##contig=<ID=NT_187392.1,length=103838>
+##contig=<ID=NT_187393.1,length=99375>
+##contig=<ID=NT_187394.1,length=73985>
+##contig=<ID=NC_000023.11,length=156040895>
+##contig=<ID=NC_000024.10,length=57227415>
+##contig=<ID=NT_187395.1,length=37240>
+##contig=<ID=NT_187396.1,length=2274>
+##contig=<ID=NT_187397.1,length=2165>
+##contig=<ID=NT_187398.1,length=1942>
+##contig=<ID=NT_187399.1,length=1472>
+##contig=<ID=NT_187400.1,length=21476>
+##contig=<ID=NT_187401.1,length=4416>
+##contig=<ID=NT_187402.1,length=1201>
+##contig=<ID=NT_187403.1,length=1444>
+##contig=<ID=NT_187404.1,length=2276>
+##contig=<ID=NT_187405.1,length=998>
+##contig=<ID=NT_187406.1,length=12399>
+##contig=<ID=NT_187407.1,length=37690>
+##contig=<ID=NT_187408.1,length=1179>
+##contig=<ID=NT_187409.1,length=2646>
+##contig=<ID=NT_187410.1,length=2489>
+##contig=<ID=NT_187411.1,length=1029>
+##contig=<ID=NT_187412.1,length=2145>
+##contig=<ID=NT_187413.1,length=2321>
+##contig=<ID=NT_187414.1,length=2140>
+##contig=<ID=NT_187415.1,length=2043>
+##contig=<ID=NT_187416.1,length=1445>
+##contig=<ID=NT_187417.1,length=981>
+##contig=<ID=NT_187418.1,length=1884>
+##contig=<ID=NT_187419.1,length=1361>
+##contig=<ID=NT_187420.1,length=392061>
+##contig=<ID=NT_187421.1,length=1233>
+##contig=<ID=NT_187422.1,length=1774>
+##contig=<ID=NT_187423.1,length=3920>
+##contig=<ID=NT_187424.1,length=92983>
+##contig=<ID=NT_187425.1,length=112505>
+##contig=<ID=NT_187426.1,length=4055>
+##contig=<ID=NT_187427.1,length=2415>
+##contig=<ID=NT_187428.1,length=2318>
+##contig=<ID=NT_187429.1,length=2186>
+##contig=<ID=NT_187430.1,length=1951>
+##contig=<ID=NT_187431.1,length=1300>
+##contig=<ID=NT_187432.1,length=22689>
+##contig=<ID=NT_187433.1,length=138126>
+##contig=<ID=NT_187434.1,length=5674>
+##contig=<ID=NT_187435.1,length=8127>
+##contig=<ID=NT_187436.1,length=6361>
+##contig=<ID=NT_187437.1,length=5353>
+##contig=<ID=NT_187438.1,length=3253>
+##contig=<ID=NT_187439.1,length=1899>
+##contig=<ID=NT_187440.1,length=2983>
+##contig=<ID=NT_187441.1,length=2168>
+##contig=<ID=NT_187442.1,length=993>
+##contig=<ID=NT_187443.1,length=91309>
+##contig=<ID=NT_187444.1,length=1202>
+##contig=<ID=NT_187445.1,length=1599>
+##contig=<ID=NT_187446.1,length=1400>
+##contig=<ID=NT_187447.1,length=2969>
+##contig=<ID=NT_187448.1,length=1553>
+##contig=<ID=NT_187449.1,length=7046>
+##contig=<ID=NT_187450.1,length=31033>
+##contig=<ID=NT_187451.1,length=44474>
+##contig=<ID=NT_187452.1,length=4685>
+##contig=<ID=NT_187453.1,length=4513>
+##contig=<ID=NT_187454.1,length=6504>
+##contig=<ID=NT_187455.1,length=6158>
+##contig=<ID=NT_187456.1,length=3041>
+##contig=<ID=NT_187457.1,length=5796>
+##contig=<ID=NT_187458.1,length=1652>
+##contig=<ID=NT_187459.1,length=1040>
+##contig=<ID=NT_187460.1,length=1368>
+##contig=<ID=NT_187461.1,length=2699>
+##contig=<ID=NT_187462.1,length=1048>
+##contig=<ID=NT_187463.1,length=1428>
+##contig=<ID=NT_187464.1,length=1428>
+##contig=<ID=NT_187465.1,length=1026>
+##contig=<ID=NT_187466.1,length=1121>
+##contig=<ID=NT_187467.1,length=1803>
+##contig=<ID=NT_187468.1,length=2855>
+##contig=<ID=NT_187469.1,length=3530>
+##contig=<ID=NT_187470.1,length=8320>
+##contig=<ID=NT_187471.1,length=1048>
+##contig=<ID=NT_187472.1,length=1045>
+##contig=<ID=NT_187473.1,length=1298>
+##contig=<ID=NT_187474.1,length=2387>
+##contig=<ID=NT_187475.1,length=1537>
+##contig=<ID=NT_187476.1,length=1143>
+##contig=<ID=NT_187477.1,length=1880>
+##contig=<ID=NT_187478.1,length=1216>
+##contig=<ID=NT_187479.1,length=970>
+##contig=<ID=NT_187480.1,length=1788>
+##contig=<ID=NT_187481.1,length=1484>
+##contig=<ID=NT_187482.1,length=1750>
+##contig=<ID=NT_187483.1,length=1308>
+##contig=<ID=NT_187484.1,length=1658>
+##contig=<ID=NT_187485.1,length=971>
+##contig=<ID=NT_187486.1,length=1930>
+##contig=<ID=NT_187487.1,length=990>
+##contig=<ID=NT_187488.1,length=4215>
+##contig=<ID=NT_187489.1,length=1136>
+##contig=<ID=NT_187490.1,length=2656>
+##contig=<ID=NT_187491.1,length=1650>
+##contig=<ID=NT_187492.1,length=1451>
+##contig=<ID=NT_187493.1,length=2378>
+##contig=<ID=NT_187494.1,length=2805>
+##contig=<ID=NT_187495.1,length=7992>
+##contig=<ID=NT_187496.1,length=7642>
+##contig=<ID=NT_113901.1,length=182896>
+##contig=<ID=NT_167213.1,length=179198>
+##contig=<ID=NT_167214.1,length=161802>
+##contig=<ID=NT_167218.1,length=179693>
+##contig=<ID=NT_187497.1,length=157432>
+##contig=<ID=NT_167220.1,length=15008>
+##contig=<ID=NT_167208.1,length=164239>
+##contig=<ID=NT_187498.1,length=210658>
+##contig=<ID=NT_187499.1,length=168472>
+##contig=<ID=NT_187500.1,length=41891>
+##contig=<ID=NT_187501.1,length=66486>
+##contig=<ID=NT_187502.1,length=198735>
+##contig=<ID=NT_187503.1,length=93321>
+##contig=<ID=NT_187504.1,length=158759>
+##contig=<ID=NT_187505.1,length=148850>
+##contig=<ID=NT_187506.1,length=150742>
+##contig=<ID=NT_187508.1,length=62944>
+##contig=<ID=NT_187509.1,length=40191>
+##contig=<ID=NT_187510.1,length=36723>
+##contig=<ID=NT_187511.1,length=79590>
+##contig=<ID=NT_187512.1,length=71251>
+##contig=<ID=NT_167209.1,length=137718>
+##contig=<ID=NT_187513.1,length=186739>
+##contig=<ID=NT_167211.2,length=176608>
+##contig=<ID=NT_113889.1,length=161147>
+##contig=<ID=NW_012132914.1,length=467143>
+##contig=<ID=NW_015495298.1,length=278659>
+##contig=<ID=NW_025791756.1,length=1572686>
+##contig=<ID=NW_011332688.1,length=305542>
+##contig=<ID=NW_014040926.1,length=349938>
+##contig=<ID=NW_009646195.1,length=166200>
+##contig=<ID=NW_018654706.1,length=166136>
+##contig=<ID=NW_019805487.1,length=44955>
+##contig=<ID=NW_009646194.1,length=186494>
+##contig=<ID=NW_018654707.1,length=140355>
+##contig=<ID=NW_014040925.1,length=141019>
+##contig=<ID=NW_017852928.1,length=551020>
+##contig=<ID=NW_009646196.1,length=122022>
+##contig=<ID=NW_025791753.1,length=516764>
+##contig=<ID=NW_025791758.1,length=211934>
+##contig=<ID=NW_025791759.1,length=250447>
+##contig=<ID=NW_025791754.1,length=847441>
+##contig=<ID=NW_011332687.1,length=460100>
+##contig=<ID=NW_018654708.1,length=330031>
+##contig=<ID=NW_014040927.1,length=212205>
+##contig=<ID=NW_025791757.1,length=210426>
+##contig=<ID=NW_025791755.1,length=335159>
+##contig=<ID=NW_021159988.1,length=84043>
+##contig=<ID=NW_025791767.1,length=244725>
+##contig=<ID=NW_025791768.1,length=174385>
+##contig=<ID=NW_025791766.1,length=489404>
+##contig=<ID=NW_025791763.1,length=284971>
+##contig=<ID=NW_012132915.1,length=481245>
+##contig=<ID=NW_025791760.1,length=431782>
+##contig=<ID=NW_025791765.1,length=955087>
+##contig=<ID=NW_018654709.1,length=181658>
+##contig=<ID=NW_025791762.1,length=500581>
+##contig=<ID=NW_025791761.1,length=535251>
+##contig=<ID=NW_025791764.1,length=120381>
+##contig=<ID=NW_015495299.1,length=535088>
+##contig=<ID=NW_018654710.1,length=140361>
+##contig=<ID=NW_011332690.1,length=365499>
+##contig=<ID=NW_021159987.1,length=145975>
+##contig=<ID=NW_011332689.1,length=208149>
+##contig=<ID=NW_017363813.1,length=411654>
+##contig=<ID=NW_025791770.1,length=301310>
+##contig=<ID=NW_025791771.1,length=475876>
+##contig=<ID=NW_009646197.1,length=451168>
+##contig=<ID=NW_012132916.1,length=373699>
+##contig=<ID=NW_011332691.1,length=415308>
+##contig=<ID=NW_021159989.1,length=215443>
+##contig=<ID=NW_018654711.1,length=175849>
+##contig=<ID=NW_012132917.1,length=165718>
+##contig=<ID=NW_009646198.1,length=305979>
+##contig=<ID=NW_019805491.1,length=105527>
+##contig=<ID=NW_019805492.1,length=195063>
+##contig=<ID=NW_019805490.1,length=302885>
+##contig=<ID=NW_019805489.1,length=197752>
+##contig=<ID=NW_019805488.1,length=164041>
+##contig=<ID=NW_025791769.1,length=469342>
+##contig=<ID=NW_021159990.1,length=235734>
+##contig=<ID=NW_021159993.1,length=176674>
+##contig=<ID=NW_013171799.1,length=90922>
+##contig=<ID=NW_025791774.1,length=205691>
+##contig=<ID=NW_021159992.1,length=53476>
+##contig=<ID=NW_021159994.1,length=125549>
+##contig=<ID=NW_021159991.1,length=341066>
+##contig=<ID=NW_021159995.1,length=276109>
+##contig=<ID=NW_013171800.1,length=163749>
+##contig=<ID=NW_013171801.1,length=236512>
+##contig=<ID=NW_025791772.1,length=308682>
+##contig=<ID=NW_017363814.1,length=420675>
+##contig=<ID=NW_025791773.1,length=113364>
+##contig=<ID=NW_015495301.1,length=205407>
+##contig=<ID=NW_015495300.1,length=230434>
+##contig=<ID=NW_025791777.1,length=2101585>
+##contig=<ID=NW_018654712.1,length=135987>
+##contig=<ID=NW_025791776.1,length=208405>
+##contig=<ID=NW_009646199.1,length=139087>
+##contig=<ID=NW_016107297.1,length=362221>
+##contig=<ID=NW_025791779.1,length=302485>
+##contig=<ID=NW_021159996.1,length=89956>
+##contig=<ID=NW_025791778.1,length=508332>
+##contig=<ID=NW_016107298.1,length=673059>
+##contig=<ID=NW_025791775.1,length=34400>
+##contig=<ID=NW_018654713.1,length=242796>
+##contig=<ID=NW_013171803.1,length=82315>
+##contig=<ID=NW_025791780.1,length=383128>
+##contig=<ID=NW_012132918.1,length=320750>
+##contig=<ID=NW_009646200.1,length=268330>
+##contig=<ID=NW_013171802.1,length=245716>
+##contig=<ID=NW_017363815.1,length=139427>
+##contig=<ID=NW_021159997.1,length=73265>
+##contig=<ID=NW_021159998.1,length=254759>
+##contig=<ID=NW_019805493.1,length=172555>
+##contig=<ID=NW_025791781.1,length=464417>
+##contig=<ID=NW_017852929.1,length=142129>
+##contig=<ID=NW_017852930.1,length=468267>
+##contig=<ID=NW_018654714.1,length=589656>
+##contig=<ID=NW_018654715.1,length=680662>
+##contig=<ID=NW_012132919.1,length=179932>
+##contig=<ID=NW_025791785.1,length=429744>
+##contig=<ID=NW_018654717.1,length=6367528>
+##contig=<ID=NW_017852932.1,length=265876>
+##contig=<ID=NW_025791782.1,length=150302>
+##contig=<ID=NW_017852931.1,length=156998>
+##contig=<ID=NW_025791784.1,length=106905>
+##contig=<ID=NW_019805494.1,length=103072>
+##contig=<ID=NW_025791786.1,length=207371>
+##contig=<ID=NW_018654716.1,length=165120>
+##contig=<ID=NW_025791783.1,length=39290>
+##contig=<ID=NW_013171804.1,length=163882>
+##contig=<ID=NW_013171805.1,length=134099>
+##contig=<ID=NW_025791789.1,length=569668>
+##contig=<ID=NW_025791787.1,length=340717>
+##contig=<ID=NW_025791788.1,length=482250>
+##contig=<ID=NW_009646201.1,length=330164>
+##contig=<ID=NW_021159999.1,length=25408>
+##contig=<ID=NW_021160000.1,length=454963>
+##contig=<ID=NW_011332694.1,length=420164>
+##contig=<ID=NW_021160001.1,length=292944>
+##contig=<ID=NW_013171806.1,length=185507>
+##contig=<ID=NW_009646202.1,length=277797>
+##contig=<ID=NW_013171807.1,length=264545>
+##contig=<ID=NW_025791790.1,length=196262>
+##contig=<ID=NW_011332693.1,length=85284>
+##contig=<ID=NW_011332692.1,length=14347>
+##contig=<ID=NW_015148966.2,length=204999>
+##contig=<ID=NW_025791792.1,length=434831>
+##contig=<ID=NW_021160004.1,length=270122>
+##contig=<ID=NW_025791794.1,length=122722>
+##contig=<ID=NW_011332695.1,length=203552>
+##contig=<ID=NW_021160006.1,length=170928>
+##contig=<ID=NW_019805496.1,length=279644>
+##contig=<ID=NW_019805495.1,length=305244>
+##contig=<ID=NW_017363816.1,length=140877>
+##contig=<ID=NW_025791793.1,length=344606>
+##contig=<ID=NW_019805498.1,length=181167>
+##contig=<ID=NW_021160005.1,length=217075>
+##contig=<ID=NW_021160003.1,length=165419>
+##contig=<ID=NW_019805497.1,length=301637>
+##contig=<ID=NW_013171808.1,length=181958>
+##contig=<ID=NW_021160002.1,length=45257>
+##contig=<ID=NW_025791791.1,length=261194>
+##contig=<ID=NW_009646203.1,length=108875>
+##contig=<ID=NW_013171809.1,length=109323>
+##contig=<ID=NW_018654718.1,length=1046838>
+##contig=<ID=NW_021160008.1,length=192531>
+##contig=<ID=NW_011332696.1,length=541038>
+##contig=<ID=NW_009646204.1,length=211377>
+##contig=<ID=NW_025791795.1,length=104537>
+##contig=<ID=NW_018654720.1,length=174808>
+##contig=<ID=NW_015148967.1,length=315610>
+##contig=<ID=NW_018654719.1,length=64689>
+##contig=<ID=NW_011332697.1,length=86533>
+##contig=<ID=NW_019805499.1,length=154139>
+##contig=<ID=NW_021160007.1,length=297568>
+##contig=<ID=NW_021160012.1,length=409912>
+##contig=<ID=NW_011332699.1,length=356766>
+##contig=<ID=NW_013171810.1,length=168146>
+##contig=<ID=NW_021160009.1,length=7309>
+##contig=<ID=NW_009646205.1,length=35455>
+##contig=<ID=NW_011332700.1,length=148762>
+##contig=<ID=NW_013171811.1,length=123480>
+##contig=<ID=NW_021160010.1,length=158944>
+##contig=<ID=NW_021160011.1,length=65394>
+##contig=<ID=NW_011332698.1,length=206320>
+##contig=<ID=NW_021160013.1,length=399183>
+##contig=<ID=NW_025791796.1,length=722645>
+##contig=<ID=NW_018654722.1,length=690932>
+##contig=<ID=NW_021160014.1,length=264228>
+##contig=<ID=NW_018654721.1,length=171798>
+##contig=<ID=NW_011332701.1,length=4998962>
+##contig=<ID=NW_021160018.1,length=396515>
+##contig=<ID=NW_021160017.1,length=5500449>
+##contig=<ID=NW_012132920.1,length=2365364>
+##contig=<ID=NW_025791798.1,length=204007>
+##contig=<ID=NW_021160016.1,length=369264>
+##contig=<ID=NW_025791797.1,length=1154574>
+##contig=<ID=NW_021160015.1,length=97763>
+##contig=<ID=NW_025791799.1,length=87715>
+##contig=<ID=NW_013171812.1,length=59016>
+##contig=<ID=NW_019805500.1,length=480415>
+##contig=<ID=NW_017852933.1,length=1927115>
+##contig=<ID=NW_021160019.1,length=270967>
+##contig=<ID=NW_013171813.1,length=267463>
+##contig=<ID=NW_018654723.1,length=78609>
+##contig=<ID=NW_012132921.1,length=169136>
+##contig=<ID=NW_025791800.1,length=334997>
+##contig=<ID=NW_017363817.1,length=281919>
+##contig=<ID=NW_021160020.1,length=137908>
+##contig=<ID=NW_016107299.1,length=154723>
+##contig=<ID=NW_017363819.1,length=276292>
+##contig=<ID=NW_025791803.1,length=538541>
+##contig=<ID=NW_025791801.1,length=372839>
+##contig=<ID=NW_017363818.1,length=246895>
+##contig=<ID=NW_019805501.1,length=116753>
+##contig=<ID=NW_025791806.1,length=172609>
+##contig=<ID=NW_025791802.1,length=234878>
+##contig=<ID=NW_025791805.1,length=187626>
+##contig=<ID=NW_021160021.1,length=56695>
+##contig=<ID=NW_025791804.1,length=144689>
+##contig=<ID=NW_019805503.1,length=163186>
+##contig=<ID=NW_014040928.1,length=205101>
+##contig=<ID=NW_019805502.1,length=230843>
+##contig=<ID=NW_013171814.1,length=407387>
+##contig=<ID=NW_018654724.1,length=93070>
+##contig=<ID=NW_025791809.1,length=226166>
+##contig=<ID=NW_025791810.1,length=89211>
+##contig=<ID=NW_025791807.1,length=333754>
+##contig=<ID=NW_021160022.1,length=493165>
+##contig=<ID=NW_014040929.1,length=405389>
+##contig=<ID=NW_025791808.1,length=137818>
+##contig=<ID=NW_009646206.1,length=370917>
+##contig=<ID=NW_016107300.1,length=163926>
+##contig=<ID=NW_016107301.1,length=170206>
+##contig=<ID=NW_016107302.1,length=168131>
+##contig=<ID=NW_016107303.1,length=293522>
+##contig=<ID=NW_016107304.1,length=241058>
+##contig=<ID=NW_016107305.1,length=159285>
+##contig=<ID=NW_016107306.1,length=178197>
+##contig=<ID=NW_016107307.1,length=166713>
+##contig=<ID=NW_016107308.1,length=99845>
+##contig=<ID=NW_016107309.1,length=161095>
+##contig=<ID=NW_016107310.1,length=223118>
+##contig=<ID=NW_016107311.1,length=100553>
+##contig=<ID=NW_016107313.1,length=171263>
+##contig=<ID=NW_016107314.1,length=145691>
+##contig=<ID=NW_016107312.1,length=156965>
+##contig=<ID=NW_025791811.1,length=273725>
+##contig=<ID=NW_025791812.1,length=355731>
+##contig=<ID=NW_021160023.1,length=519485>
+##contig=<ID=NW_025791813.1,length=336752>
+##contig=<ID=NW_025791814.1,length=1020778>
+##contig=<ID=NW_025791815.1,length=189707>
+##contig=<ID=NW_021160026.1,length=412368>
+##contig=<ID=NW_021160024.1,length=461303>
+##contig=<ID=NW_009646207.1,length=156562>
+##contig=<ID=NW_014040930.1,length=155930>
+##contig=<ID=NW_014040931.1,length=174749>
+##contig=<ID=NW_009646208.1,length=153027>
+##contig=<ID=NW_015148968.1,length=145162>
+##contig=<ID=NW_021160025.1,length=12295>
+##contig=<ID=NW_015148969.2,length=101040>
+##contig=<ID=NW_017363820.1,length=188004>
+##contig=<ID=NW_021160031.1,length=17435>
+##contig=<ID=NW_025791820.1,length=330493>
+##contig=<ID=NW_021160028.1,length=28824>
+##contig=<ID=NW_025791816.1,length=68810>
+##contig=<ID=NW_021160029.1,length=68192>
+##contig=<ID=NW_025791817.1,length=140567>
+##contig=<ID=NW_021160027.1,length=403128>
+##contig=<ID=NW_025791819.1,length=294119>
+##contig=<ID=NW_021160030.1,length=14678>
+##contig=<ID=NW_025791818.1,length=619716>
+##contig=<ID=NW_018654725.1,length=48370>
+##contig=<ID=NW_025791821.1,length=865743>
+##contig=<ID=NW_018654726.1,length=209722>
+##contig=<ID=NW_009646209.1,length=101150>
+##contig=<ID=NT_187515.1,length=354444>
+##contig=<ID=NT_187517.1,length=256271>
+##contig=<ID=NT_187514.1,length=109528>
+##contig=<ID=NT_187520.1,length=185285>
+##contig=<ID=NW_003315905.1,length=182439>
+##contig=<ID=NW_003315906.1,length=110268>
+##contig=<ID=NW_003315907.2,length=366580>
+##contig=<ID=NT_187521.1,length=50258>
+##contig=<ID=NT_187519.1,length=911658>
+##contig=<ID=NT_187516.1,length=425601>
+##contig=<ID=NT_187518.1,length=165834>
+##contig=<ID=NT_187525.1,length=136240>
+##contig=<ID=NT_187526.1,length=70887>
+##contig=<ID=NT_187529.1,length=223625>
+##contig=<ID=NT_187522.1,length=120616>
+##contig=<ID=NW_003315908.1,length=143390>
+##contig=<ID=NT_187524.1,length=133041>
+##contig=<ID=NT_187531.1,length=138019>
+##contig=<ID=NT_187530.1,length=110395>
+##contig=<ID=NT_187528.1,length=110099>
+##contig=<ID=NW_003571033.2,length=96131>
+##contig=<ID=NW_003315909.1,length=123821>
+##contig=<ID=NT_187527.1,length=174166>
+##contig=<ID=NT_187523.1,length=161578>
+##contig=<ID=NW_003871060.2,length=173151>
+##contig=<ID=NT_187535.1,length=109187>
+##contig=<ID=NT_187537.1,length=224108>
+##contig=<ID=NW_003315913.1,length=180671>
+##contig=<ID=NT_187533.1,length=173649>
+##contig=<ID=NT_187536.1,length=248252>
+##contig=<ID=NT_187538.1,length=113034>
+##contig=<ID=NT_187532.1,length=205312>
+##contig=<ID=NT_187534.1,length=162429>
+##contig=<ID=NT_187539.1,length=184404>
+##contig=<ID=NT_187540.1,length=220246>
+##contig=<ID=NW_003315915.1,length=376187>
+##contig=<ID=NT_187541.1,length=111943>
+##contig=<ID=NT_167250.2,length=586476>
+##contig=<ID=NT_187544.1,length=158965>
+##contig=<ID=NW_003315914.1,length=164536>
+##contig=<ID=NT_187542.1,length=119912>
+##contig=<ID=NT_187545.1,length=205944>
+##contig=<ID=NT_187543.1,length=244096>
+##contig=<ID=NT_187550.1,length=126136>
+##contig=<ID=NT_187548.1,length=179043>
+##contig=<ID=NT_187547.1,length=195710>
+##contig=<ID=NW_003315920.1,length=82728>
+##contig=<ID=NW_003571036.1,length=226852>
+##contig=<ID=NT_187551.1,length=164558>
+##contig=<ID=NW_003315917.2,length=1612928>
+##contig=<ID=NW_003315918.1,length=101241>
+##contig=<ID=NT_187549.1,length=172708>
+##contig=<ID=NW_003315919.1,length=173459>
+##contig=<ID=NT_187546.1,length=131892>
+##contig=<ID=NT_167244.2,length=4672374>
+##contig=<ID=NT_187555.1,length=175808>
+##contig=<ID=NT_187554.1,length=152148>
+##contig=<ID=NW_003315921.1,length=124736>
+##contig=<ID=NT_187556.1,length=870480>
+##contig=<ID=NT_187557.1,length=75005>
+##contig=<ID=NW_004166862.2,length=185823>
+##contig=<ID=NT_187552.1,length=197536>
+##contig=<ID=NT_187553.1,length=271782>
+##contig=<ID=NT_187558.1,length=157952>
+##contig=<ID=NT_187561.1,length=209586>
+##contig=<ID=NT_187559.1,length=158166>
+##contig=<ID=NW_003315922.2,length=119183>
+##contig=<ID=NT_187562.1,length=1111570>
+##contig=<ID=NT_187564.1,length=271455>
+##contig=<ID=NT_187563.1,length=126434>
+##contig=<ID=NT_187560.1,length=209988>
+##contig=<ID=NT_187572.1,length=145606>
+##contig=<ID=NT_187568.1,length=282736>
+##contig=<ID=NT_187565.1,length=292436>
+##contig=<ID=NT_187576.1,length=985506>
+##contig=<ID=NT_187570.1,length=300230>
+##contig=<ID=NT_187577.1,length=624492>
+##contig=<ID=NT_187566.1,length=141812>
+##contig=<ID=NT_187567.1,length=374415>
+##contig=<ID=NT_187574.1,length=133535>
+##contig=<ID=NT_187575.1,length=36640>
+##contig=<ID=NT_187573.1,length=158983>
+##contig=<ID=NT_187571.1,length=305841>
+##contig=<ID=NT_187569.1,length=132244>
+##contig=<ID=NW_003315928.1,length=162988>
+##contig=<ID=NW_003315929.1,length=71551>
+##contig=<ID=NW_003315930.1,length=171286>
+##contig=<ID=NW_003315931.1,length=60032>
+##contig=<ID=NT_187578.1,length=439082>
+##contig=<ID=NW_003315934.1,length=179254>
+##contig=<ID=NT_187579.1,length=181496>
+##contig=<ID=NW_003315935.1,length=309802>
+##contig=<ID=NT_187586.1,length=210133>
+##contig=<ID=NT_187584.1,length=177092>
+##contig=<ID=NT_187585.1,length=296895>
+##contig=<ID=NT_187583.1,length=204059>
+##contig=<ID=NW_003315936.1,length=154407>
+##contig=<ID=NW_003871073.1,length=200998>
+##contig=<ID=NW_003871074.1,length=191409>
+##contig=<ID=NT_187582.1,length=67707>
+##contig=<ID=NT_187581.1,length=186169>
+##contig=<ID=NW_003571049.1,length=167313>
+##contig=<ID=NW_003571050.1,length=408271>
+##contig=<ID=NT_187588.1,length=40090>
+##contig=<ID=NW_003315938.1,length=120804>
+##contig=<ID=NT_187587.1,length=238139>
+##contig=<ID=NW_003315939.2,length=169178>
+##contig=<ID=NW_003315941.1,length=138655>
+##contig=<ID=NW_003315942.2,length=152874>
+##contig=<ID=NT_187590.1,length=119498>
+##contig=<ID=NW_003315940.1,length=184319>
+##contig=<ID=NT_187589.1,length=76061>
+##contig=<ID=NT_187591.1,length=56134>
+##contig=<ID=NT_187594.1,length=191684>
+##contig=<ID=NT_187593.1,length=180306>
+##contig=<ID=NT_187597.1,length=103832>
+##contig=<ID=NT_187595.1,length=169134>
+##contig=<ID=NT_187592.1,length=306913>
+##contig=<ID=NT_187596.1,length=37287>
+##contig=<ID=NT_187598.1,length=322166>
+##contig=<ID=NT_187601.1,length=1511111>
+##contig=<ID=NT_187599.1,length=180703>
+##contig=<ID=NT_187600.1,length=1351393>
+##contig=<ID=NT_187602.1,length=478999>
+##contig=<ID=NT_187604.1,length=263054>
+##contig=<ID=NT_187603.1,length=327382>
+##contig=<ID=NW_003315943.1,length=296527>
+##contig=<ID=NT_187605.1,length=244917>
+##contig=<ID=NW_003315944.2,length=388773>
+##contig=<ID=NT_187606.1,length=430880>
+##contig=<ID=NT_187610.1,length=134193>
+##contig=<ID=NT_187609.1,length=63982>
+##contig=<ID=NT_187608.1,length=232857>
+##contig=<ID=NT_187607.1,length=2659700>
+##contig=<ID=NW_003315945.1,length=192462>
+##contig=<ID=NW_003315946.1,length=89672>
+##contig=<ID=NW_003315952.3,length=375691>
+##contig=<ID=NT_187613.1,length=391357>
+##contig=<ID=NT_187611.1,length=196688>
+##contig=<ID=NT_187614.1,length=2877074>
+##contig=<ID=NW_003871091.1,length=278131>
+##contig=<ID=NW_003871092.1,length=70345>
+##contig=<ID=NW_003315953.2,length=133151>
+##contig=<ID=NT_167251.2,length=1821992>
+##contig=<ID=NW_003315954.1,length=223995>
+##contig=<ID=NT_187615.1,length=235827>
+##contig=<ID=NT_187616.1,length=108763>
+##contig=<ID=NW_003315955.1,length=90219>
+##contig=<ID=NT_187612.1,length=178921>
+##contig=<ID=NT_187618.1,length=111737>
+##contig=<ID=NW_003315956.1,length=289831>
+##contig=<ID=NW_003315959.1,length=164789>
+##contig=<ID=NW_003315960.1,length=198278>
+##contig=<ID=NW_003315957.1,length=104552>
+##contig=<ID=NW_003315958.1,length=167950>
+##contig=<ID=NW_003315961.1,length=159547>
+##contig=<ID=NT_187617.1,length=167999>
+##contig=<ID=NT_187622.1,length=61734>
+##contig=<ID=NT_187621.1,length=52969>
+##contig=<ID=NW_003315962.1,length=385657>
+##contig=<ID=NW_003315964.2,length=170222>
+##contig=<ID=NW_003315965.1,length=188024>
+##contig=<ID=NW_003315963.1,length=155864>
+##contig=<ID=NT_187619.1,length=43156>
+##contig=<ID=NT_187620.1,length=233762>
+##contig=<ID=NW_003571054.1,length=987716>
+##contig=<ID=NW_003315966.2,length=128386>
+##contig=<ID=NT_187623.1,length=118774>
+##contig=<ID=NT_187625.1,length=58661>
+##contig=<ID=NT_187624.1,length=183433>
+##contig=<ID=NW_003315967.2,length=63917>
+##contig=<ID=NT_187628.1,length=166743>
+##contig=<ID=NT_187627.1,length=143900>
+##contig=<ID=NW_003315968.2,length=201197>
+##contig=<ID=NW_003315969.2,length=74653>
+##contig=<ID=NW_003315970.2,length=116689>
+##contig=<ID=NT_187626.1,length=82692>
+##contig=<ID=NT_187629.1,length=259914>
+##contig=<ID=NT_187632.1,length=186262>
+##contig=<ID=NT_187633.1,length=304135>
+##contig=<ID=NT_187630.1,length=263666>
+##contig=<ID=NT_187631.1,length=101331>
+##contig=<ID=NW_003315972.2,length=96924>
+##contig=<ID=NW_003315971.2,length=162811>
+##contig=<ID=NT_187634.1,length=284869>
+##contig=<ID=NT_187635.1,length=144206>
+##contig=<ID=NT_187646.1,length=162212>
+##contig=<ID=NT_187648.1,length=214158>
+##contig=<ID=NT_187647.1,length=161218>
+##contig=<ID=NT_187649.1,length=162896>
+##contig=<ID=NT_187650.1,length=378547>
+##contig=<ID=NT_187651.1,length=1144418>
+##contig=<ID=NT_187652.1,length=130957>
+##contig=<ID=NT_113891.3,length=4795265>
+##contig=<ID=NT_187653.1,length=190869>
+##contig=<ID=NT_187655.1,length=136959>
+##contig=<ID=NT_187654.1,length=318687>
+##contig=<ID=NT_187656.1,length=106711>
+##contig=<ID=NT_187657.1,length=214625>
+##contig=<ID=NT_187658.1,length=572349>
+##contig=<ID=NT_187659.1,length=196384>
+##contig=<ID=NT_187660.1,length=5161414>
+##contig=<ID=NT_187662.1,length=137721>
+##contig=<ID=NT_187664.1,length=157099>
+##contig=<ID=NT_187661.1,length=325800>
+##contig=<ID=NW_003871093.1,length=88070>
+##contig=<ID=NT_187663.1,length=1423190>
+##contig=<ID=NT_187665.1,length=174061>
+##contig=<ID=NT_187666.1,length=157710>
+##contig=<ID=NW_003571055.2,length=729520>
+##contig=<ID=NW_004504305.1,length=74013>
+##contig=<ID=NT_187667.1,length=274009>
+##contig=<ID=NT_187678.1,length=166540>
+##contig=<ID=NT_187679.1,length=555799>
+##contig=<ID=NT_167245.2,length=4604811>
+##contig=<ID=NT_187680.1,length=229282>
+##contig=<ID=NT_187681.1,length=218612>
+##contig=<ID=NW_003571056.2,length=1064304>
+##contig=<ID=NT_187682.1,length=176103>
+##contig=<ID=NT_187688.1,length=163458>
+##contig=<ID=NT_167246.2,length=4677643>
+##contig=<ID=NW_003571057.2,length=1091841>
+##contig=<ID=NT_187689.1,length=197351>
+##contig=<ID=NT_167247.2,length=4827813>
+##contig=<ID=NW_003571058.2,length=1066390>
+##contig=<ID=NT_187690.1,length=164170>
+##contig=<ID=NT_167248.2,length=4606388>
+##contig=<ID=NW_003571059.2,length=1002683>
+##contig=<ID=NT_187691.1,length=165607>
+##contig=<ID=NT_167249.2,length=4929269>
+##contig=<ID=NW_003571060.1,length=987100>
+##contig=<ID=NT_187692.1,length=76752>
+##contig=<ID=NW_003571061.2,length=796479>
+##contig=<ID=NT_187693.1,length=1066800>
+##contig=<ID=NT_187636.1,length=248807>
+##contig=<ID=NT_187637.1,length=170399>
+##contig=<ID=NT_187638.1,length=157053>
+##contig=<ID=NT_187639.1,length=171027>
+##contig=<ID=NT_187640.1,length=204239>
+##contig=<ID=NT_187641.1,length=209512>
+##contig=<ID=NT_187642.1,length=155532>
+##contig=<ID=NT_187643.1,length=170698>
+##contig=<ID=NT_187644.1,length=184499>
+##contig=<ID=NT_187645.1,length=170680>
+##contig=<ID=NT_187668.1,length=205194>
+##contig=<ID=NT_187669.1,length=170665>
+##contig=<ID=NT_187670.1,length=184516>
+##contig=<ID=NT_187671.1,length=190932>
+##contig=<ID=NT_187672.1,length=123111>
+##contig=<ID=NT_187673.1,length=170701>
+##contig=<ID=NT_187674.1,length=198005>
+##contig=<ID=NT_187675.1,length=282224>
+##contig=<ID=NT_187676.1,length=187935>
+##contig=<ID=NT_187677.1,length=189352>
+##contig=<ID=NT_187683.1,length=186203>
+##contig=<ID=NT_187684.1,length=200773>
+##contig=<ID=NT_187685.1,length=170148>
+##contig=<ID=NT_187686.1,length=215732>
+##contig=<ID=NT_187687.1,length=170537>
+##contig=<ID=NT_113949.2,length=177381>
+##contig=<ID=NC_012920.1,length=16569>
+##ALT=<ID=*,Description="Represents allele(s) other than observed.">
+##INFO=<ID=INDEL,Number=0,Type=Flag,Description="Indicates that the variant is an INDEL.">
+##INFO=<ID=IDV,Number=1,Type=Integer,Description="Maximum number of raw reads supporting an indel">
+##INFO=<ID=IMF,Number=1,Type=Float,Description="Maximum fraction of raw reads supporting an indel">
+##INFO=<ID=DP,Number=1,Type=Integer,Description="Raw read depth">
+##INFO=<ID=VDB,Number=1,Type=Float,Description="Variant Distance Bias for filtering splice-site artefacts in RNA-seq data (bigger is better)",Version="3">
+##INFO=<ID=RPBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Read Position Bias (closer to 0 is better)">
+##INFO=<ID=MQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality Bias (closer to 0 is better)">
+##INFO=<ID=BQBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Base Quality Bias (closer to 0 is better)">
+##INFO=<ID=MQSBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Mapping Quality vs Strand Bias (closer to 0 is better)">
+##INFO=<ID=SCBZ,Number=1,Type=Float,Description="Mann-Whitney U-z test of Soft-Clip Length Bias (closer to 0 is better)">
+##INFO=<ID=SGB,Number=1,Type=Float,Description="Segregation based metric, http://samtools.github.io/bcftools/rd-SegBias.pdf">
+##INFO=<ID=MQ0F,Number=1,Type=Float,Description="Fraction of MQ0 reads (smaller is better)">
+##FORMAT=<ID=PL,Number=G,Type=Integer,Description="List of Phred-scaled genotype likelihoods">
+##FORMAT=<ID=AD,Number=R,Type=Integer,Description="Allelic depths (high-quality bases)">
+##FORMAT=<ID=GT,Number=1,Type=String,Description="Genotype">
+##INFO=<ID=AC,Number=A,Type=Integer,Description="Allele count in genotypes for each ALT allele, in the same order as listed">
+##INFO=<ID=AN,Number=1,Type=Integer,Description="Total number of alleles in called genotypes">
+##INFO=<ID=DP4,Number=4,Type=Integer,Description="Number of high-quality ref-forward , ref-reverse, alt-forward and alt-reverse bases">
+##INFO=<ID=MQ,Number=1,Type=Integer,Description="Average mapping quality">
+##bcftools_callVersion=1.23.1+htslib-1.23.1
+##bcftools_callCommand=call -mv -Ob -o Variant_calling/variants.bcf Variant_calling/pileup.bcf; Date=Wed Jul  8 22:39:24 2026
+##bcftools_viewVersion=1.23.1+htslib-1.23.1
+##bcftools_viewCommand=view Variant_calling/variants.bcf; Date=Wed Jul  8 22:39:29 2026
+#CHROM	POS	ID	REF	ALT	QUAL	FILTER	INFO	FORMAT	Aligned_reads/L1.sorted.bam	Aligned_reads/L2.sorted.bam
+NC_000001.11	241174979	.	T	C	7.01214	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:33,3,0:0,1	./.:0,0,0:0,0
+NC_000001.11	241174989	.	G	A	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000001.11	241174997	.	G	A	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000001.11	241175014	.	C	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000001.11	241175237	.	G	C	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000002.12	227399571	.	C	T	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000002.12	227399655	.	T	C	24.0638	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:51,3,0:0,1	./.:0,0,0:0,0
+NC_000002.12	227399656	.	G	A	27.0553	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:54,3,0:0,1	./.:0,0,0:0,0
+NC_000003.12	88779078	.	ctttttttttttttttttt	ctttttttttttt	65.0472	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:92,6,0:0,2	./.:0,0,0:0,0
+NC_000004.12	38882610	.	caa	ca	17.1315	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:44,6,0:0,2	./.:0,0,0:0,0
+NC_000004.12	38882619	.	A	G	28.0535	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:55,3,0:0,1	./.:0,0,0:0,0
+NC_000004.12	82471232	.	G	A	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000004.12	82471239	.	C	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000004.12	88036177	.	C	G	39.929	.	DP=4;VDB=0.0221621;SGB=0.461295;RPBZ=0;MQBZ=0;BQBZ=0;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=1,0,3,0;MQ=60	GT:PL:AD	./.:0,0,0:0,0	0/1:71,0,21:1,3
+NC_000004.12	88038229	.	G	A	254.305	.	DP=251;VDB=0;SGB=45.5142;RPBZ=0.109983;MQBZ=0;BQBZ=-0.414456;SCBZ=0;MQ0F=0;AC=3;AN=4;DP4=1,0,250,0;MQ=60	GT:PL:AD	0/1:33,0,33:1,1	1/1:255,255,0:0,249
+NC_000004.12	88038593	.	A	G	175.004	.	DP=275;VDB=4.54082e-12;SGB=89.2461;RPBZ=-1.35012;MQBZ=0;BQBZ=6.94703;SCBZ=1.48543;MQ0F=0;AC=1;AN=4;DP4=0,144,0,131;MQ=60	GT:PL:AD	0/0:0,6,64:2,0	0/1:208,0,199:142,130
+NC_000004.12	88055969	.	T	G	34.0485	.	DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL:AD	./.:0,0,0:0,0	1/1:61,6,0:0,2
+NC_000004.12	88065593	.	cttttttttttttttt	ctttttttttttt,cttttttttttttt	216.573	.	INDEL;IDV=42;IMF=0.461538;DP=92;VDB=6.66342e-16;SGB=-12.3947;RPBZ=5.59101;MQBZ=0;BQBZ=-3.03067;SCBZ=-0.936777;MQ0F=0;AC=3,1;AN=4;DP4=0,36,0,34;MQ=60	GT:PL:AD	1/1:60,3,0,60,3,60:0,1,0	1/2:224,180,154,93,10,97:36,6,15
+NC_000004.12	88074769	.	A	G	40.0473	.	DP=2;VDB=0.06;SGB=-0.759771;MQ0F=0;AC=4;AN=4;DP4=0,0,2,0;MQ=53	GT:PL:AD	1/1:33,3,0:0,1	1/1:34,3,0:0,1
+NC_000004.12	121726273	.	A	G	10.457	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=40	GT:PL:AD	1/1:37,3,0:0,1	./.:0,0,0:0,0
+NC_000004.12	121726391	.	C	T	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000007.14	55860169	.	A	G	11.3757	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:38,3,0:0,1	./.:0,0,0:0,0
+NC_000007.14	71605679	.	A	G	72.0473	.	DP=6;VDB=0.0221621;SGB=0.461295;MQSBZ=0;MQ0F=0;AC=2;AN=2;DP4=0,0,1,2;MQ=60	GT:PL:AD	1/1:99,9,0:0,3	./.:0,0,0:0,0
+NC_000007.14	101961862	.	A	T	8.68025	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=35	GT:PL:AD	1/1:35,3,0:0,1	./.:0,0,0:0,0
+NC_000007.14	102206885	.	C	T	80.0474	.	DP=4;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,2,0;MQ=60	GT:PL:AD	1/1:107,6,0:0,2	./.:0,0,0:0,0
+NC_000008.11	23621743	.	T	C	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000008.11	32111304	.	A	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000008.11	97005088	.	cttttttttttt	ctttttttttt	7.82886	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=49	GT:PL:AD	1/1:34,6,0:0,2	./.:0,0,0:0,0
+NC_000008.11	121606303	.	ctttttttttttttttt	cTtttttttttttttttt	7.82886	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.38;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:34,6,0:0,2	./.:0,0,0:0,0
+NC_000008.11	121606337	.	G	C	4.79824	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:30,3,0:0,1	./.:0,0,0:0,0
+NC_000011.10	111809517	.	tacacacacacacacacacacac	tACacacacacacacacacacacac	37.7808	.	INDEL;IDV=13;IMF=0.2;DP=66;VDB=1.31998e-07;SGB=-6.25646;RPBZ=-0.153791;MQBZ=0.495261;BQBZ=0.316028;SCBZ=0;MQ0F=0;AC=3;AN=4;DP4=52,0,14,0;MQ=59	GT:PL:AD	0/1:59,7,42:52,9	1/1:18,3,0:0,1
+NC_000011.10	111837479	.	A	G	13.3895	.	DP=10;SGB=-0.516033;RPBZ=-0.816497;MQBZ=0;MQSBZ=0;BQBZ=0.5;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=2,2,0,1;MQ=60	GT:PL:AD	0/1:45,0,198:4,1	./.:0,0,0:0,0
+NC_000011.10	111840556	.	T	G	6.23073	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:32,3,0:0,1	./.:0,0,0:0,0
+NC_000011.10	111868370	.	A	G	140.972	.	DP=37;VDB=1.30483e-15;SGB=13.0002;RPBZ=-1.64253;MQBZ=0;BQBZ=-3.72069;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=16,0,21,0;MQ=60	GT:PL:AD	0/1:171,0,164:16,21	./.:0,0,0:0,0
+NC_000011.10	111870383	.	A	C	13.2231	.	DP=4;VDB=0.8;SGB=0.00473136;RPBZ=0.774597;MQBZ=0;BQBZ=1.54919;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=0,2,0,2;MQ=60	GT:PL:AD	0/1:43,0,35:2,2	./.:0,0,0:0,0
+NC_000013.11	72868116	.	A	G	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000013.11	72868125	.	C	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000015.10	60782203	.	G	A	7.01214	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:33,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	2090851	.	G	A	5.48381	.	DP=2;SGB=-0.516033;RPBZ=1;MQBZ=0;BQBZ=-1;SCBZ=0;MQ0F=0;AC=2;AN=4;DP4=1,0,1,0;MQ=60	GT:PL:AD	0/1:0,3,38:1,0	0/1:37,3,0:0,1
+NC_000016.10	2090982	.	C	T	3.55323	.	DP=15;SGB=-0.516033;RPBZ=-2.09129;MQBZ=0;MQSBZ=0;BQBZ=0.15162;SCBZ=0;MQ0F=0;AC=1;AN=4;DP4=1,10,0,1;MQ=60	GT:PL:AD	0/0:0,33,255:11,0	0/1:37,3,0:0,1
+NC_000016.10	2092494	.	A	C	67.1429	.	DP=66;VDB=4.35785e-25;SGB=-15.77;RPBZ=-2.59665;MQBZ=0;BQBZ=-5.15459;SCBZ=0;MQ0F=0;AC=2;AN=4;DP4=0,21,0,45;MQ=60	GT:PL:AD	0/1:51,0,26:14,32	0/1:50,0,13:7,13
+NC_000016.10	2093102	.	CGGGGGGG	CGGGGGG	22.9519	.	INDEL;IDV=16;IMF=0.238806;DP=139;VDB=1.36258e-06;SGB=-7.48484;RPBZ=6.54227;MQBZ=0.385695;BQBZ=0.814204;SCBZ=0;MQ0F=0;AC=1;AN=4;DP4=0,121,0,18;MQ=59	GT:PL:AD	0/1:57,0,40:51,16	0/0:0,162,87:70,2
+NC_000016.10	2097610	.	C	G	6.23073	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:32,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	2099480	.	C	G	90.0475	.	DP=5;VDB=0.00215942;SGB=-0.802589;MQ0F=0;AC=4;AN=4;DP4=0,0,5,0;MQ=43	GT:PL:AD	1/1:85,12,0:0,4	1/1:32,3,0:0,1
+NC_000016.10	2101866	.	A	G	49.047	.	DP=3;VDB=0.0221621;SGB=-0.8159;MQ0F=0;AC=4;AN=4;DP4=0,0,3,0;MQ=41	GT:PL:AD	1/1:44,6,0:0,2	1/1:32,3,0:0,1
+NC_000016.10	2103142	.	C	G	76.5253	.	DP=31;VDB=2.26006e-08;SGB=-6.25646;RPBZ=-1.30532;MQBZ=0.806322;BQBZ=-1.76969;SCBZ=-0.907485;MQ0F=0;AC=2;AN=4;DP4=17,0,14,0;MQ=56	GT:PL:AD	0/1:101,0,121:15,13	0/1:9,0,47:2,1
+NC_000016.10	2103910	.	G	C	330.985	.	DP=174;VDB=2.85491e-36;SGB=-29.2716;RPBZ=1.07558;MQBZ=0;BQBZ=0.228987;SCBZ=0;MQ0F=0;AC=2;AN=4;DP4=0,85,0,89;MQ=60	GT:PL:AD	0/1:185,0,190:65,60	0/1:179,0,164:20,29
+NC_000016.10	2104477	.	A	G	113.048	.	DP=5;VDB=0.484771;SGB=0.908071;MQSBZ=-1.41421;MQ0F=0;AC=2;AN=2;DP4=0,0,1,3;MQ=40	GT:PL:AD	1/1:140,12,0:0,4	./.:0,0,0:0,0
+NC_000016.10	2105151	.	A	G	51.047	.	DP=3;VDB=0.0249187;SGB=0.461295;MQ0F=0;AC=2;AN=2;DP4=0,0,3,0;MQ=55	GT:PL:AD	1/1:78,9,0:0,3	./.:0,0,0:0,0
+NC_000016.10	2107758	.	A	G,T	104.159	.	DP=7;VDB=7.99767e-05;SGB=-0.933479;MQ0F=0;AC=3,1;AN=4;DP4=0,0,7,0;MQ=60	GT:PL:AD	1/2:106,54,45,62,0,56:0,3,2	1/1:58,6,0,58,6,58:0,2,0
+NC_000016.10	2113118	.	T	C	13.7391	.	DP=21;VDB=0.00833403;SGB=2.63044;RPBZ=0.391187;MQBZ=-2.11057;BQBZ=-2.14912;SCBZ=0;MQ0F=0;AC=1;AN=4;DP4=8,0,6,0;MQ=44	GT:PL:AD	0/1:47,0,101:6,6	0/0:0,6,61:2,0
+NC_000016.10	2114807	.	C	T	486.031	.	DP=355;VDB=0;SGB=-1.38629;RPBZ=1.57284;MQBZ=-1.95404;MQSBZ=5.60551;BQBZ=1.72887;SCBZ=0.083189;MQ0F=0.0140845;AC=4;AN=4;DP4=0,2,21,268;MQ=36	GT:PL:AD	1/1:255,255,0:2,163	1/1:255,255,0:0,125
+NC_000016.10	2115479	.	C	T	188.191	.	DP=285;VDB=2.57345e-09;SGB=15.0794;RPBZ=-5.63293;MQBZ=0;MQSBZ=0;BQBZ=2.57678;SCBZ=0;MQ0F=0;AC=1;AN=4;DP4=143,83,1,23;MQ=60	GT:PL:AD	0/0:0,255,255:192,0	0/1:222,0,255:34,24
+NC_000016.10	2116671	.	G	A	64.3809	.	DP=174;VDB=5.29025e-10;SGB=17.852;RPBZ=-0.633234;MQBZ=-1.73234;BQBZ=-6.35517;SCBZ=0.835559;MQ0F=0;AC=1;AN=4;DP4=0,146,0,28;MQ=58	GT:PL:AD	0/1:99,0,152:67,28	0/0:0,238,226:79,0
+NC_000016.10	2116900	.	G	A	221.18	.	DP=358;VDB=1;SGB=60.8271;RPBZ=2.48867;MQBZ=2.98258;MQSBZ=-13.9054;BQBZ=3.18409;SCBZ=0;MQ0F=0;AC=1;AN=4;DP4=40,98,44,46;MQ=47	GT:PL:AD	0/1:255,0,255:64,90	0/0:0,223,255:74,0
+NC_000016.10	2117873	.	G	A	274.672	.	DP=501;VDB=0.999492;SGB=-82.9708;RPBZ=9.58788;MQBZ=-6.56327;MQSBZ=-10.4291;BQBZ=-0.374263;SCBZ=-2.60862;MQ0F=0.00998004;AC=3;AN=4;DP4=71,46,155,109;MQ=24	GT:PL:AD	1/1:214,255,0:5,204	0/1:95,0,255:112,59
+NC_000016.10	2117969	.	G	A	221.243	.	DP=281;VDB=1.68826e-16;SGB=-31.7264;RPBZ=0.32005;MQBZ=2.19685;MQSBZ=-12.2972;BQBZ=4.30657;SCBZ=-1.63519;MQ0F=0.024911;AC=1;AN=4;DP4=23,161,29,68;MQ=24	GT:PL:AD	0/0:0,255,207:108,1	0/1:255,0,225:76,95
+NC_000016.10	2119000	.	G	A	221.198	.	DP=436;VDB=1;SGB=-17.3043;RPBZ=3.90262;MQBZ=-2.49402;MQSBZ=15.6406;BQBZ=1.71834;SCBZ=-0.58506;MQ0F=0;AC=1;AN=4;DP4=44,249,18,32;MQ=59	GT:PL:AD	0/0:0,255,255:228,1	0/1:255,0,255:65,49
+NC_000016.10	6907605	.	tgg	tg	16.1532	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQSBZ=1.97189;BQBZ=-1.65606;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:43,6,0:0,2	./.:0,0,0:0,0
+NC_000016.10	14926431	.	A	G	22.4846	.	DP=7;VDB=0.00671048;SGB=1.27626;RPBZ=1.36931;MQBZ=1.36931;MQSBZ=0;BQBZ=-1.36931;SCBZ=0;MQ0F=0.142857;AC=1;AN=2;DP4=1,1,4,0;MQ=18	GT:PL:AD	./.:0,0,0:0,0	0/1:52,0,9:2,4
+NC_000016.10	15135461	.	C	T	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=27	GT:PL:AD	1/1:27,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	15135466	.	A	G	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=27	GT:PL:AD	1/1:27,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	15135836	.	C	T	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=27	GT:PL:AD	1/1:27,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	15135840	.	C	T	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=27	GT:PL:AD	1/1:27,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	16369162	.	T	C	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=27	GT:PL:AD	./.:0,0,0:0,0	1/1:27,3,0:0,1
+NC_000016.10	16369213	.	A	G	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=27	GT:PL:AD	./.:0,0,0:0,0	1/1:27,3,0:0,1
+NC_000016.10	16369220	.	C	T	3.03792	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=27	GT:PL:AD	./.:0,0,0:0,0	1/1:27,3,0:0,1
+NC_000016.10	71958065	.	A	G	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	71958094	.	A	G	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000016.10	71958216	.	T	A	10.457	.	DP=1;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,0,1;MQ=60	GT:PL:AD	1/1:37,3,0:0,1	./.:0,0,0:0,0
+NC_000017.11	7827973	.	G	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000018.10	14927973	.	attttttttttttt	attttttttttt	14.2143	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:41,6,0:0,2	./.:0,0,0:0,0
+NC_000019.10	33946350	.	C	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NC_000020.11	54230540	.	atttttttttttttttt	attttttttttttt	51.047	.	INDEL;IDV=2;IMF=1;DP=2;VDB=0.02;SGB=0.0985265;MQ0F=0;AC=2;AN=2;DP4=0,0,1,1;MQ=60	GT:PL:AD	1/1:78,6,0:0,2	./.:0,0,0:0,0
+NC_000023.11	24161887	.	A	T	33.0489	.	DP=2;SGB=-0.157211;MQ0F=0;AC=2;AN=2;DP4=0,0,1,0;MQ=60	GT:PL:AD	1/1:60,3,0:0,1	./.:0,0,0:0,0
+NT_187607.1	744629	.	C	G	13.517	.	DP=4;VDB=0.0618664;SGB=0.461295;RPBZ=0.942809;MQBZ=-0.57735;BQBZ=0.471405;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=1,0,3,0;MQ=21	GT:PL:AD	./.:0,0,0:0,0	0/1:43,0,10:1,3
+NT_187607.1	744889	.	A	G	8.67194	.	DP=6;VDB=0.0221621;SGB=0.620439;RPBZ=0;MQBZ=0;BQBZ=1;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=0,3,0,3;MQ=21	GT:PL:AD	./.:0,0,0:0,0	0/1:38,0,38:3,3
+NT_187607.1	744926	.	G	A	7.82091	.	DP=6;VDB=0.0221621;SGB=0.620439;RPBZ=-1;MQBZ=-1.58114;BQBZ=1;SCBZ=0;MQ0F=0;AC=1;AN=2;DP4=0,3,0,3;MQ=21	GT:PL:AD	./.:0,0,0:0,0	0/1:37,0,39:3,3
